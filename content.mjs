@@ -265,6 +265,13 @@ export const content = {
           status: 'ready',
           href: '/docs/enflow-ai-whitepaper-v3.0.0.pdf',
         },
+        {
+          title: 'Enflow AI Kullanım Kılavuzu v3.0.0',
+          description: 'Ekran ekran kullanım kılavuzu: 19 bölüm, 258 ekran görüntüsü; gösterge paneli, modüller, hesaplama mantığı ve modüller arası entegrasyon.',
+          format: 'PDF',
+          status: 'ready',
+          href: '/docs/enflow-ai-kullanim-kilavuzu-v3.0.0.pdf',
+        },
       ],
     },
     analytics: {
